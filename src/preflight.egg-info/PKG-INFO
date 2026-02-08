@@ -1,0 +1,9 @@
+Metadata-Version: 2.4
+Name: preflight
+Version: 0.1.0
+Summary: Local pre-commit/PR sanity checks
+Author: preflight contributors
+License-Expression: MIT
+Requires-Python: >=3.10
+License-File: LICENSE
+Dynamic: license-file

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68.0", "setuptools-scm>=8.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "preflight"
+version = "0.1.0"
+description = "Local pre-commit/PR sanity checks"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "preflight contributors" }]
+
+[project.scripts]
+preflight = "preflight.cli:cli_main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
